@@ -6,8 +6,7 @@ Repositorio académico de la asignatura **Modelado Matemático**, correspondient
 
 El caso de estudio analiza un sistema autónomo de tres ecuaciones diferenciales ordinarias (EDO) para describir la evolución longitudinal (en años) de la **enfermedad pulmonar obstructiva crónica (EPOC)** a partir de series de tiempo normalizadas y suavizadas.
 
-**Autor:** Venegas Torres Jose
-
+**Autor:** Venegas Torres Jose  
 **Docente:** Dr. Paul Antonio Valle Trujillo  
 **Departamento:** Ingeniería Eléctrica y Electrónica  
 **Institución:** Tecnológico Nacional de México / Instituto Tecnológico de Tijuana  
