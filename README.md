@@ -1,3 +1,5 @@
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=Jose-VenTor/Proyecto-Final)
+
 # Proyecto Académico — Modelado matemático e identificación simbólica de la EPOC
 
 Repositorio académico de la asignatura **Modelado Matemático**, correspondiente a la **Maestría en Ciencias de la Ingeniería** del Tecnológico Nacional de México / Instituto Tecnológico de Tijuana. La práctica integra modelado compartimental, regresión simbólica mediante Eureqa, análisis cualitativo de sistemas dinámicos no lineales, análisis de consistencia dimensional y simulación numérica *in silico* en MATLAB.
