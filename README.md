@@ -41,7 +41,7 @@ El caso de estudio analiza un sistema autónomo de tres ecuaciones diferenciales
 
 Este proyecto aborda el problema inverso de identificación y análisis de un sistema dinámico no lineal para la **enfermedad pulmonar obstructiva crónica (EPOC)**. A partir de series de tiempo longitudinales suavizadas y normalizadas en un horizonte de $t \in [0, 26]$ años, el modelo fue identificado mediante **regresión simbólica** en el software *Eureqa* (programación genética), obteniendo un sistema acoplado de tres EDO con ocho parámetros estimados ($\rho_1, \dots, \rho_8$).
 
-Posteriormente, en el cuaderno computacional **`Venegas_[Nombre]_[NoControl].mlx`**, se realiza la integración numérica del sistema, se evalúa la consistencia dimensional y de signos, se demuestra la invariancia positiva del ortante $\mathbb{R}_{+,0}^3$ y se contrasta la interpretación mecanística frente a la fenomenológica de cada término con las trayectorias temporales observadas.
+Posteriormente, en el cuaderno computacional **`Venegas_m26210088 proyecto.mlx`**, se realiza la integración numérica del sistema, se evalúa la consistencia dimensional y de signos, se demuestra la invariancia positiva del ortante $\mathbb{R}_{+,0}^3$ y se contrasta la interpretación mecanística frente a la fenomenológica de cada término con las trayectorias temporales observadas.
 
 **Palabras clave:** ecuaciones diferenciales ordinarias; EPOC; identificación de sistemas; MATLAB; modelado compartimental; regresión simbólica; sistemas dinámicos no lineales.
 
