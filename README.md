@@ -75,13 +75,9 @@ La **EPOC** es una patología respiratoria heterogénea y progresiva caracteriza
 
 Los registros originales (*Data Raw*) expresan las magnitudes de cada variable en sus escalas de medición originales ($x(t) \in [0, 4]$, $y(t) \in [0, 20]$ y $z(t) \in [0, 10]$) a lo largo de $t \in [0, 26]$ años.
 
-![Series de tiempo crudas de las variables de estado de la EPOC](data_raw.png)
-
 **Figura 1.** Series de tiempo originales (*Data Raw*) de $x(t)$, $y(t)$ y $z(t)$ en el horizonte $t \in [0, 26]$ años previas al preprocesamiento.
 
 Para la identificación del modelo en *Eureqa*, las series fueron preprocesadas mediante suavizado y normalización respecto a su valor máximo (*Data Smooth & Normalize*), acotando las variables al rango adimensional $[0, 1]$.
-
-![Series de tiempo suavizadas y normalizadas de la EPOC](data_smooth_normalize.png)
 
 **Figura 2.** Series de tiempo preprocesadas (*Data Smooth & Normalize*) empleadas para la estimación de parámetros mediante regresión simbólica.
 
