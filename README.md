@@ -62,7 +62,7 @@ Aplicar herramientas de modelado matemático, regresión simbólica, análisis c
 - Analizar la estructura algebraica del sistema de EDO identificado mediante regresión simbólica.
 - Clasificar los términos de las ecuaciones según su naturaleza mecanística, fenomenológica o hipotética.
 - Verificar la consistencia dimensional, de signos y la no negatividad (invariancia positiva) de las soluciones.
-- Resolver numéricamente el sistema de EDO en MATLAB (**`Venegas_[Nombre]_[NoControl].mlx`**) a partir de las condiciones iniciales experimentales.
+- Resolver numéricamente el sistema de EDO en MATLAB (**`Venegas_m26210088 proyecto.mlx`**) a partir de las condiciones iniciales experimentales.
 - Contrastar cualitativamente las trayectorias simuladas con las series de tiempo suavizadas y normalizadas.
 - Evaluar las limitaciones de identificabilidad estructural y plausibilidad biológica del modelo.
 
@@ -183,7 +183,7 @@ Los parámetros del sistema fueron identificados en *Eureqa* sobre las series su
 <a id="metodos"></a>
 ## Métodos numéricos y simulación
 
-En el cuaderno **`Venegas_[Nombre]_[NoControl].mlx`** se implementa la solución numérica del sistema de EDO utilizando los solvers de MATLAB mediante una función vectorial que recibe el vector de estados $\mathbf{X} = [x, y, z]^T$ y el vector de parámetros $\boldsymbol{\rho}$:
+En el cuaderno **`Venegas_m26210088 proyecto.mlx`** se implementa la solución numérica del sistema de EDO utilizando los solvers de MATLAB mediante una función vectorial que recibe el vector de estados $\mathbf{X} = [x, y, z]^T$ y el vector de parámetros $\boldsymbol{\rho}$:
 
 ```matlab
 function dX = modeloEPOC(~, X, rho)
@@ -251,7 +251,7 @@ flowchart LR
 <a id="actividades"></a>
 ## Actividades y secciones del cuaderno MATLAB (`Venegas_[Nombre]_[NoControl].mlx`)
 
-El archivo **`Venegas_[Nombre]_[NoControl].mlx`** constituye el cuaderno computacional principal de la práctica y desarrolla las siguientes etapas:
+El archivo **`Venegas_m26210088 proyecto.mlx`** constituye el cuaderno computacional principal de la práctica y desarrolla las siguientes etapas:
 
 1. **Información general:** Identificación del estudiante, número de control, asignatura y docente.
 2. **Definición de datos experimentales y condiciones iniciales:** Carga y visualización de las series crudas (*Data Raw*) y normalizadas (*Data Smooth & Normalize*) de $x(t)$, $y(t)$ y $z(t)$ en el intervalo $t \in [0, 26]$ años.
@@ -296,7 +296,7 @@ Para ejecutar el cuaderno computacional y compilar el documento técnico se requ
 <a id="reproducibilidad"></a>
 ## Reproducibilidad
 
-1. Abrir **`Venegas_[Nombre]_[NoControl].mlx`** en MATLAB o MATLAB Online.
+1. Abrir **`Venegas_m26210088 proyecto.mlx`** en MATLAB o MATLAB Online.
 2. Ejecutar todas las secciones del cuaderno de forma secuencial para verificar la integración numérica del sistema de EDO y generar las gráficas comparativas de $x(t)$, $y(t)$ y $z(t)$.
 3. Compilar `main.tex` utilizando `pdflatex` para generar el informe completo con el análisis dimensional, tabla de parámetros y discusión fisiopatológica.
 
